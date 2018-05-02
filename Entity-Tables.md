@@ -1,8 +1,8 @@
-##Entities
+## Entities
 
 An entity is a conceptual "thing" about which we wish to collect and store data, such as a user, a company, an event, a building, etc. The complete data for an entity is typically distributed over multiple data items, possibly in multiple data stores. For instance, a commerce web site user has authentication data, profile data, shopping cart data, order data, payment method data, invoice data, etc.
 
-##Entity Table
+## Entity Table
 
 An entity table stores data about entities. Each item in the table has two key attributes: `owner_key` and `entity_key`. The entity key is a unique key that identifies the conceptual entity about which the data item pertains. The owner key is the entity key of the conceptual entity that owns the data item.
 
