@@ -25,7 +25,7 @@ The entity ID is the part of the key that follows the colon; it must be unique w
 An entity table does not care about the source of an entity ID, only that it is unique within an entity class.
 
 
-## Retrieving data items
+## Retrieving Data Items
 
 To retrieve data items you must know either the owner key or the entity key of the items you wish to retrieve. You can retrieve all the employees of a department by querying with the department's entity key as the `owner_key` and asking for all items with an `entity_key` thats starts with `employee:` (or whatever entity class name you use for employess in your entity table). You can query on `entity_key` with a specific entity's key and ask for items belonging to all owners; in this way you retrieve all the data items in the table that pertain to a specific entity. Or you can query on an `entity_key` for all items with an `owner_key` that start with a specific entity class, such as `chat-forum:`, and in that way retrieve all the chat forums to which a web site user has subscribed.
 
